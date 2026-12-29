@@ -12,7 +12,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LinearRegression
 print("Libraries imported successfully!")
 # Load the CSV file
-df = pd.read_csv("Student_Performance_Subject_Topic.csv")
+df = pd.read_csv("StudentPerfomanceFactors.csv")
 # Display dataset information
 print("Dataset loaded successfully!")
 df
